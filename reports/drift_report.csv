@@ -1,0 +1,11 @@
+feature,psi,status
+debt_to_income,0.3816,alert
+loan_to_income,0.3115,alert
+revolving_utilization,0.292,alert
+employment_length_years,0.0034,stable
+annual_income,0.0017,stable
+loan_amount,0.0016,stable
+age,0.0015,stable
+num_open_credit_lines,0.0013,stable
+credit_history_years,0.0009,stable
+num_late_payments_12m,0.0006,stable

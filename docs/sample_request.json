@@ -1,0 +1,14 @@
+{
+  "age": 35,
+  "annual_income": 72000,
+  "employment_length_years": 6,
+  "debt_to_income": 0.31,
+  "credit_history_years": 9,
+  "num_open_credit_lines": 7,
+  "num_late_payments_12m": 1,
+  "revolving_utilization": 0.42,
+  "loan_amount": 18000,
+  "loan_purpose": "debt_consolidation",
+  "home_ownership": "mortgage",
+  "state": "CA"
+}

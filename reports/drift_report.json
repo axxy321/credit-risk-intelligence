@@ -1,0 +1,52 @@
+[
+  {
+    "feature": "debt_to_income",
+    "psi": 0.3816,
+    "status": "alert"
+  },
+  {
+    "feature": "loan_to_income",
+    "psi": 0.3115,
+    "status": "alert"
+  },
+  {
+    "feature": "revolving_utilization",
+    "psi": 0.292,
+    "status": "alert"
+  },
+  {
+    "feature": "employment_length_years",
+    "psi": 0.0034,
+    "status": "stable"
+  },
+  {
+    "feature": "annual_income",
+    "psi": 0.0017,
+    "status": "stable"
+  },
+  {
+    "feature": "loan_amount",
+    "psi": 0.0016,
+    "status": "stable"
+  },
+  {
+    "feature": "age",
+    "psi": 0.0015,
+    "status": "stable"
+  },
+  {
+    "feature": "num_open_credit_lines",
+    "psi": 0.0013,
+    "status": "stable"
+  },
+  {
+    "feature": "credit_history_years",
+    "psi": 0.0009,
+    "status": "stable"
+  },
+  {
+    "feature": "num_late_payments_12m",
+    "psi": 0.0006,
+    "status": "stable"
+  }
+]

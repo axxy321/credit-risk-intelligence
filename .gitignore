@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.cache/
+.DS_Store
+.venv/
+*.pyc
+*.egg-info/
+.streamlit/
