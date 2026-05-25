@@ -2,6 +2,21 @@
 
 An end-to-end, production-style data science project that predicts loan default risk, explains model decisions, exposes a scoring API, and monitors data drift. It is designed as a portfolio showcase for data scientist roles requiring statistics, data handling, modeling, visualization, programming, and data cleaning.
 
+## Second Showcase Project
+
+This repo now also includes a more visual, recruiter-friendly project: **SaaS Churn Command Center**.
+
+![SaaS churn executive snapshot](reports/churn_command_center/figures/executive_snapshot.png)
+
+Open the full project notes here: [docs/churn_command_center/README.md](docs/churn_command_center/README.md)
+
+Run it with:
+
+```bash
+make churn
+make churn-dashboard
+```
+
 ## Why This Project Stands Out
 
 - **Business problem:** prioritize loan applications by probability of default and expected financial risk.

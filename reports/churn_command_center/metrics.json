@@ -1,0 +1,13 @@
+{
+  "roc_auc": 0.8608,
+  "average_precision": 0.8102,
+  "threshold": 0.2871,
+  "precision_at_threshold": 0.55,
+  "recall_at_threshold": 0.9222,
+  "customers_scored": 3750,
+  "predicted_churn_rate": 0.4572,
+  "annual_revenue_at_risk": 67650533.32,
+  "retention_queue_size": 450,
+  "expected_saved_arr": 3625404.59,
+  "top_decile_avg_risk": 0.9254
+}
